@@ -480,11 +480,11 @@ if st.session_state.search_results:
                         # قراءة المفتاح السري من Streamlit Secrets أو متغيرات البيئة
                         api_key = None
                         try:
-                            api_key = st.secrets.get("GEMINI_API_KEY")
+                            api_key = st.secrets.get("GeminiAPIKey")
                         except Exception:
                             pass
                         if not api_key:
-                            api_key = os.environ.get("GEMINI_API_KEY")
+                            api_key = os.environ.get("GeminiAPIKey")
 
                         report_text = ""
                         if api_key:
