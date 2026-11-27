@@ -1,0 +1,6 @@
+streamlit
+pandas
+google-play-scraper
+scikit-learn
+plotly
+google-genai
